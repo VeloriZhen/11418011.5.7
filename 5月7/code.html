@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>奔跑吧！辣炒年糕 | Run! Tteokbokki</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #FFF9F0;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+        .custom-shadow {
+            box-shadow: 0 10px 30px -15px rgba(255, 209, 220, 0.3);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed-variant": "#5d4037",
+                      "inverse-surface": "#3e2c26",
+                      "surface-container-lowest": "#ffffff",
+                      "outline": "#817476",
+                      "on-secondary-fixed": "#2c160e",
+                      "on-primary-container": "#7a5761",
+                      "tertiary": "#7a5642",
+                      "secondary-fixed-dim": "#e7bdb1",
+                      "primary-fixed-dim": "#e7bbc6",
+                      "surface-bright": "#fff8f6",
+                      "on-tertiary-fixed": "#2e1506",
+                      "surface-container-highest": "#fadcd2",
+                      "on-background": "#271812",
+                      "surface-container-low": "#fff1ec",
+                      "primary-container": "#ffd1dc",
+                      "on-tertiary-container": "#7d5944",
+                      "background": "#fff8f6",
+                      "secondary-fixed": "#ffdbd0",
+                      "on-error": "#ffffff",
+                      "inverse-primary": "#e7bbc6",
+                      "inverse-on-surface": "#ffede7",
+                      "tertiary-fixed-dim": "#ebbda4",
+                      "tertiary-fixed": "#ffdbc9",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#f1d4ca",
+                      "on-surface": "#271812",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#5f3f2c",
+                      "surface": "#fff8f6",
+                      "on-surface-variant": "#4f4446",
+                      "on-secondary-container": "#795950",
+                      "tertiary-container": "#ffd4bd",
+                      "surface-container": "#ffe9e2",
+                      "error-container": "#ffdad6",
+                      "primary-fixed": "#ffd9e2",
+                      "outline-variant": "#d3c3c5",
+                      "secondary": "#77574d",
+                      "error": "#ba1a1a",
+                      "surface-container-high": "#ffe2d8",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-fixed-variant": "#5e3e47",
+                      "primary": "#78555e",
+                      "surface-tint": "#78555e",
+                      "on-primary-fixed": "#2d141c",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#fadcd2",
+                      "secondary-container": "#fed3c7"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "xl": "80px",
+                      "unit": "8px",
+                      "container-max": "1200px",
+                      "lg": "48px",
+                      "md": "24px",
+                      "sm": "12px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "label-caps": ["Be Vietnam Pro"],
+                      "h1": ["Plus Jakarta Sans"],
+                      "h2": ["Plus Jakarta Sans"],
+                      "body-md": ["Be Vietnam Pro"],
+                      "body-lg": ["Be Vietnam Pro"],
+                      "h3": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface bg-background">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#FFF9F0] dark:bg-stone-900 border-b border-[#5D4037]/10 shadow-[0_10px_30px_-15px_rgba(255,209,220,0.3)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant transition-opacity hover:opacity-80 active:scale-95 duration-200" data-icon="menu">menu</span>
+<h1 class="font-h1 text-lg font-black tracking-tight text-[#5D4037] dark:text-[#FFF9F0]">奔跑吧！辣炒年糕</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#FFD1DC] transition-opacity hover:opacity-80 active:scale-95 duration-200" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</header>
+<main class="pt-16 pb-24">
+<!-- Hero Section -->
+<section class="relative w-full px-md py-xl flex flex-col items-center text-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20 blur-[2px]" data-alt="overhead view of a bubbling spicy korean tteokbokki hotpot with fish cakes and scallions in a black iron pot with soft warm steam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq5Ac1qRfVcVbuK9AkxA_GWsPSbKk8taRcdrt7txZMEj2xahkrg_k7nySwCilJEcITeOFW3grzxCTESrxzu84b-mZ2ct4y-MjCmD6ngmW7wcUtFQDXUOHuX4UM8Xj1kLBMvYSbJ86G1Rz4wuoRFVZom-RxDqOanFwr4gIix8oNIWwzziEMjAPSc3O2GUpnXAmEbef2FDiQS6BIa5ySZmvxwjfISMLXAz064lQNE0J9eO1UZbZLY02FumaPhKkr802hylgIpcJEaQ4"/>
+<div class="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background"></div>
+</div>
+<div class="relative z-10 space-y-md px-6">
+<h2 class="font-h1 text-h1 text-on-surface">道地韓式年糕鍋<br/><span class="text-primary">溫暖你的胃</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xs mx-auto">
+                    源自首爾街頭的純粹美味，每一口都是精心熬煮的濃郁幸福。
+                </p>
+<button class="bg-primary-container text-on-primary-container font-h3 py-4 px-10 rounded-full custom-shadow active:scale-95 transition-transform duration-200">
+                    查看菜單
+                </button>
+</div>
+</section>
+<!-- Features Bento -->
+<section class="px-6 py-lg space-y-md">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="p-md bg-surface-container-low rounded-xl flex flex-col items-center text-center space-y-sm">
+<div class="w-14 h-14 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+</div>
+<h3 class="font-h3 text-h3">道地口味</h3>
+<p class="font-body-md text-on-surface-variant">由韓國主廚親自傳授，完美復刻首爾風味。</p>
+</div>
+<div class="p-md bg-white rounded-xl flex flex-col items-center text-center space-y-sm shadow-sm">
+<div class="w-14 h-14 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined" data-icon="eco">eco</span>
+</div>
+<h3 class="font-h3 text-h3">新鮮食材</h3>
+<p class="font-body-md text-on-surface-variant">每日嚴選在地時蔬與空運韓國辣醬調製。</p>
+</div>
+<div class="p-md bg-secondary-container rounded-xl flex flex-col items-center text-center space-y-sm">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="chair">chair</span>
+</div>
+<h3 class="font-h3 text-h3">舒適環境</h3>
+<p class="font-body-md text-on-surface-variant">極簡韓式空間，是約會與聚餐的最佳選擇。</p>
+</div>
+</div>
+</section>
+<!-- Menu Grid -->
+<section class="px-6 py-lg">
+<div class="flex justify-between items-end mb-md">
+<h2 class="font-h2 text-h2">人氣必點</h2>
+<p class="text-primary font-bold">查看全部</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Tteokbokki -->
+<div class="relative aspect-square rounded-[32px] overflow-hidden custom-shadow group cursor-pointer menu-item-card" title="點擊放大圖片">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="close-up of spicy korean tteokbokki with melted cheese on top in a shallow bowl with warm studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5f6hYG1z1gV5w7aUjp8w6JFupAAl4cNZazxxper-hI3u-Ue9Z-Q8P9VWLGynt80ioiWIh8t36SILl6lh6VvKcL9hfNEtkT2_-l9wf7yP_HekGGoWn89FXeNO0QJGj0mDr1QB18FhLDOffEH8PWNU9FZfsltzflWFyuLB1UGu2FKNtB4O0hm4c7TMMWa7c3JmXsA7AmnUvJMp9Z3w5Uc4gemrMTnII8t7pNEuaJVsqdY1ukm7AHHAj5nZPczkPK9leDJ5leDtx55c"/>
+<div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-on-surface/60 to-transparent">
+<p class="text-white font-h3 text-md">招牌年糕鍋</p>
+</div>
+</div>
+<!-- Fried Chicken -->
+<div class="relative aspect-square rounded-[32px] overflow-hidden custom-shadow group cursor-pointer menu-item-card" title="點擊放大圖片">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="crispy korean fried chicken glazed with spicy red sauce garnished with sesame seeds on a white plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgJncUgN_lSVtAQnqpbalou_bauyJ-bMj70xrXtKGtM0VDMxSUcUL56f098J8Rs3uAOaB8QJbm3L88uqqrAgT-HbqMDVR9cme2mku7CiY15rllaOL5VfID8DaklYI5N1MM0-IWOYDr6clFpGdkZMRC-fnZpVfllki4TgJlAS0JCsgqzYP-NNLsjOCxp0jnSaEJljobGNDVle1gquy067esAMxdkrJCtKieVbxnoB6PBvJKx8cge6IAY_Rj3O5E8I8Mc7xr5AKofCk"/>
+<div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-on-surface/60 to-transparent">
+<p class="text-white font-h3 text-md">韓式炸雞</p>
+</div>
+</div>
+<!-- Kimbap -->
+<div class="relative aspect-square rounded-[32px] overflow-hidden custom-shadow group cursor-pointer menu-item-card" title="點擊放大圖片">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="neatly sliced korean kimbap with colorful vegetable fillings on a rustic wooden tray with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFWEtwcILQ5aBEZz5caB6VsqVVjjmk0ZFR0OANEkewBc65CwqJ1mUcVSgAg35qqnr9YV1-Fe4hvLwkNYfmXj68MRwpL26CIloAe9IOHceiD0LO5nuRcv7rJoG92jJZEs3WkgoXwm4oyvDYYh6t6C6JzISZGjWqPut_xPSPa1tAyJyDuoxRogyAEgt9cEDbZ7cnrDCF1UlLwbUhlj3gF43uWO2F8wKpNUQ1Kf2kOiPBI_R-Vn84JHr5xK-gHkmM5z5_3FcpsQFTDqk"/>
+<div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-on-surface/60 to-transparent">
+<p class="text-white font-h3 text-md">麻油紫菜飯捲</p>
+</div>
+</div>
+<!-- Seafood Pancake -->
+<div class="relative aspect-square rounded-[32px] overflow-hidden custom-shadow group cursor-pointer menu-item-card" title="點擊放大圖片">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="savory korean seafood pancake with scallions and squid on a stone plate with dipping sauce" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBD6GuQ26skVsupCfxCYsGj1aewZiETKgrvhXYKKxDtsgX3XlTVBGE5vsURPn1ksaslbKOPuaoZCr2wD_QxuxssjAUdfT9HTF0VILTbqdsKy7N0XhW5cHcnW5CL3o1poPWlDRlU6lyW3QF9gkY96dLtjskdfzYWwNh-mMiSKEOgbnFbKXVHCnWGw_IDxIFLcCwNYDgc2YG3BCVaSM8Wc7ncDB8b1Mu82r9iaBtGy_DxN7MFb06K8eeB_SA6eMq_r8e0fRYM2tuHUI"/>
+<div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-on-surface/60 to-transparent">
+<p class="text-white font-h3 text-md">海鮮煎餅</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Section -->
+<section class="px-6 py-lg space-y-md">
+<h2 class="font-h2 text-h2 text-center">門市資訊</h2>
+<div class="w-full h-64 rounded-[32px] bg-surface-container-high relative overflow-hidden custom-shadow">
+<iframe src="https://maps.google.com/maps?q=奔跑吧！年糕鍋&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+<div class="text-center space-y-xs mt-4">
+<p class="font-body-lg text-on-surface font-bold text-primary">奔跑吧！年糕鍋 台中一中店</p>
+<p class="font-body-md text-on-surface">台中市北區一中街89號</p>
+<p class="font-body-md text-on-surface-variant">04-2223-7155</p>
+<p class="font-body-md text-on-surface-variant">週一至週日 11:30 - 21:30</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-6 py-12 mb-20 flex flex-col items-center gap-6 text-center bg-[#FFF9F0] dark:bg-stone-950 border-t border-[#5D4037]/5">
+<div class="text-lg font-bold text-[#5D4037]">奔跑吧！辣炒年糕</div>
+<div class="text-sm text-[#5D4037]/80 space-y-1 mt-2">
+<p>台中市北區一中街89號</p>
+<p>聯絡電話：04-2223-7155</p>
+<p>營業時間：週一至週日 11:30 - 21:30</p>
+</div>
+<div class="flex gap-lg mt-2">
+<span class="material-symbols-outlined text-[#5D4037]/70 hover:text-[#FFD1DC] transition-colors cursor-pointer" data-icon="phone">phone</span>
+<span class="material-symbols-outlined text-[#5D4037]/70 hover:text-[#FFD1DC] transition-colors cursor-pointer" data-icon="mail">mail</span>
+<span class="material-symbols-outlined text-[#5D4037]/70 hover:text-[#FFD1DC] transition-colors cursor-pointer" data-icon="share">share</span>
+</div>
+<div class="flex gap-4 text-sm text-[#5D4037]/70">
+<span class="cursor-pointer hover:text-[#5D4037]">隱私政策</span>
+<span class="cursor-pointer hover:text-[#5D4037]">服務條款</span>
+<span class="cursor-pointer hover:text-[#5D4037]">聯繫我們</span>
+</div>
+<p class="font-body-md text-sm text-[#5D4037]">© 2024 Run! Tteokbokki. 版權所有。</p>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-[#FFF9F0]/90 backdrop-blur-md dark:bg-stone-900/90 rounded-t-[32px] border-t border-[#FFD1DC]/20 shadow-[0_-8px_25px_rgba(93,64,55,0.05)]">
+<div class="flex flex-col items-center justify-center text-[#5D4037] bg-[#FFD1DC] rounded-full px-4 py-1">
+<span class="material-symbols-outlined" data-icon="home" data-weight="fill">home</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium">首頁</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5D4037]/60 dark:text-stone-500 hover:text-[#FFD1DC] transition-colors">
+<span class="material-symbols-outlined" data-icon="restaurant_menu">restaurant_menu</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium">菜單</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5D4037]/60 dark:text-stone-500 hover:text-[#FFD1DC] transition-colors">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium">預訂</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5D4037]/60 dark:text-stone-500 hover:text-[#FFD1DC] transition-colors">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium">分店</span>
+</div>
+</nav>
+<!-- FAB for quick contact (Optional but nice) -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-on-secondary-fixed-variant text-white rounded-full flex items-center justify-center shadow-xl z-40 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</button>
+<!-- Image Modal -->
+<div id="imageModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/80 opacity-0 transition-opacity duration-300 backdrop-blur-sm">
+    <div class="relative max-w-4xl w-[90%] md:w-auto scale-95 transition-transform duration-300" id="modalContent">
+        <button id="closeModalBtn" class="absolute -top-12 right-0 text-white hover:text-primary-container transition-colors p-2 z-[110]">
+            <span class="material-symbols-outlined text-4xl">close</span>
+        </button>
+        <img id="modalImg" class="w-full h-auto max-h-[80vh] object-contain rounded-2xl shadow-2xl relative z-[105]" src="" alt="Menu item">
+        <p id="modalCaption" class="text-center text-white mt-4 font-h3 text-2xl tracking-wide drop-shadow-md relative z-[105]"></p>
+    </div>
+</div>
+
+<script>
+    const modal = document.getElementById('imageModal');
+    const modalImg = document.getElementById('modalImg');
+    const modalCaption = document.getElementById('modalCaption');
+    const modalContent = document.getElementById('modalContent');
+    const closeBtn = document.getElementById('closeModalBtn');
+    const menuItems = document.querySelectorAll('.menu-item-card');
+
+    function openModal(imgSrc, captionText) {
+        modalImg.src = imgSrc;
+        modalCaption.textContent = captionText;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        
+        // Trigger reflow
+        void modal.offsetWidth;
+        
+        modal.classList.remove('opacity-0');
+        modalContent.classList.remove('scale-95');
+        modalContent.classList.add('scale-100');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+        modal.classList.add('opacity-0');
+        modalContent.classList.remove('scale-100');
+        modalContent.classList.add('scale-95');
+        
+        setTimeout(() => {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }, 300);
+    }
+
+    menuItems.forEach(item => {
+        item.addEventListener('click', () => {
+            const img = item.querySelector('img');
+            const caption = item.querySelector('p').textContent;
+            openModal(img.src, caption);
+        });
+    });
+
+    closeBtn.addEventListener('click', closeModal);
+    
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            closeModal();
+        }
+    });
+    
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+            closeModal();
+        }
+    });
+</script>
+</body></html>
